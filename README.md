@@ -9,7 +9,7 @@ Software engineer working on observability in New York.
 - [NNDigitKit](https://github.com/dmicz/NNDigitKit) — older C++. MNIST digit recognition with the matrix math written by hand.
 
 ### Writing
-[dmicz.github.io](https://dmicz.github.io)
+[dmicz.dev](https://dmicz.dev)
 
 - [Building a Smart Food Inventory App with Palantir Foundry](https://dmicz.github.io/software-engineering/palantir-dorm-inventory/) — I kept letting lemons rot at the bottom of my fridge.
 - [SVD Image Compression](https://dmicz.github.io/machine-learning/svd-image-compression/)

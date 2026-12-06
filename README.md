@@ -1,6 +1,6 @@
 ## Dennis Miczek
 
-Software engineer at Palantir. New York.
+Software engineer working on observability in New York.
 
 ### Projects
 - [minViT](https://github.com/dmicz/minViT) — a Vision Transformer you can read end to end, plus a notebook on finetuning bigger ones. [Video](https://www.youtube.com/watch?v=krTL2uH-L40).

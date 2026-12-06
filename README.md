@@ -14,7 +14,3 @@ Software engineer working on observability in New York.
 - [Building a Smart Food Inventory App with Palantir Foundry](https://dmicz.github.io/software-engineering/palantir-dorm-inventory/) — I kept letting lemons rot at the bottom of my fridge.
 - [SVD Image Compression](https://dmicz.github.io/machine-learning/svd-image-compression/)
 - [Code Golf](https://dmicz.github.io/code-golf/code-golf-1/) — 1074 bytes down to 274.
-
----
-
-[email](mailto:dennis.miczek@gmail.com)
